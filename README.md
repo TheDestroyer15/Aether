@@ -1,2 +1,10 @@
 # Aether
-A Quantum Circuit execution engine that emulates a gate-based quantum acceleration using FPGA hardware.
+
+A C++ quantum circuit simulator and experimental QPU architecture.
+
+Features
+- State vector simulation
+- Quantum gates
+- Circuit execution
+- Measurement
+- FPGA acceleration 

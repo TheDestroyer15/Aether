@@ -1,0 +1,2 @@
+constexpr double SQRT2_INV = 0.7071067811865475;
+constexpr double PI = 3.14159265358979323846;
