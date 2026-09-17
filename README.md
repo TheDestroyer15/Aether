@@ -1,10 +1,4 @@
 # Aether
 
-A C++ quantum circuit simulator and experimental QPU architecture.
+An experimental Quantum Computer Emulator
 
-Features
-- State vector simulation
-- Quantum gates
-- Circuit execution
-- Measurement
-- FPGA acceleration 
